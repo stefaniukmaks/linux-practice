@@ -1,0 +1,13 @@
+[Unit]
+Description=BOSS HTTP Server
+After=network.target
+
+[Service]
+Type=simple
+User=BOSS
+WorkingDirectory=/home/BOSS
+ExecStart=/usr/bin/python3 /home/BOSS/server.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
